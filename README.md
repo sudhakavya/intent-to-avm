@@ -39,4 +39,4 @@ If you try it on your own network layout, [open an issue](https://github.com/sud
 
 ## Research
 
-This reference implementation covers the networking subset of the [Intent-to-AVM IEEE paper](https://doi.org/10.1109/ICCIDS69108.2026.11407594). Kiran Paul Kanikaram cites Intent-to-AVM as reference [12] when discussing the design principles behind [Risk-Stratified Code Verification](https://ieeexplore.ieee.org/document/11747597).
+This reference implementation covers the networking subset of the [Intent-to-AVM IEEE paper](https://doi.org/10.1109/ICCIDS69108.2026.11407594). 
